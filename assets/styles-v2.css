@@ -19,3 +19,23 @@ nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-de
 .records li p {
   color: var(--ink);
 }
+
+.portrait-frame {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.portrait-frame p,
+.portrait-frame figure {
+  margin: 0;
+}
+
+.portrait-frame img {
+  display: block;
+  width: 360px;
+  max-width: none;
+  height: auto;
+  transform: translate(-100px, -60px);
+}
